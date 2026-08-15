@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Zoom Out Embedded Page</title>
+    <style>
+        /* Container to control zoom */
+        .iframe-container {
+            width: 100%;
+            overflow: hidden; /* Hide scrollbars caused by scaling */
+        }
+
+        .iframe-container iframe {
+            transform: scale(0.8); /* 80% zoom */
+            transform-origin: 0 0; /* Scale from top-left corner */
+            width: 125%; /* Compensate for scale so it fills container */
+            height: 800px; /* Adjust height as needed */
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Pure CSS Art Challenge</h2>
+
+    <div class="iframe-container">
+        <iframe src="https://aishwarya-chamanoor.github.io/golgappe-css-art"></iframe>
+    </div>
+
+</body>
+</html>
